@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["BDB","DGD","BDB"],
+  "key": {"B":"minecraft:blue_ice","D":"minecraft:diamond","G":"minecraft:golden_apple"},
+  "result": { "id": "bloxmod:ice_v2", "count": 1 }
+}

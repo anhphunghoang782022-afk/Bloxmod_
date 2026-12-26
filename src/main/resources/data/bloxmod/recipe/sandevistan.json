@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["DED","RNR","DED"],
+  "key": {"D":"minecraft:diamond","E":"minecraft:ender_eye","R":"minecraft:redstone_block","N":"minecraft:netherite_ingot"},
+  "result": { "id": "bloxmod:sandevistan", "count": 1 }
+}

@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "bloxmod",
+	"version": "${version}",
+	"name": "Blox Fruits & Sandevistan",
+	"description": "Sandevistan (Cyberpunk) + Dough V2, Ice V2 and Tiger fruits inspired by Blox Fruits. Fan-made, uses no original assets.",
+	"authors": ["You"],
+	"license": "CC0-1.0",
+	"icon": "assets/bloxmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.bloxmod.BloxMod"],
+		"client": ["com.bloxmod.client.BloxModClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

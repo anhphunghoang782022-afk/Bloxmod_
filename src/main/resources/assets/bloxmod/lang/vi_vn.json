@@ -1,0 +1,36 @@
+{
+  "itemGroup.bloxmod": "Blox Fruits & Sandevistan",
+
+  "item.bloxmod.sandevistan": "Sandevistan",
+  "item.bloxmod.dough_v2": "Trái Dough V2 (Thức tỉnh)",
+  "item.bloxmod.ice_v2": "Trái Băng V2 (Thức tỉnh)",
+  "item.bloxmod.tiger": "Trái Hổ (Tiger)",
+
+  "key.category.bloxmod.main": "Blox Fruits & Sandevistan",
+  "key.bloxmod.move_z": "Chiêu Z của trái",
+  "key.bloxmod.move_x": "Chiêu X của trái",
+  "key.bloxmod.move_c": "Chiêu C của trái",
+  "key.bloxmod.move_v": "Chiêu V của trái",
+  "key.bloxmod.move_f": "Chiêu F của trái",
+  "key.bloxmod.sandevistan": "Bật/tắt Sandevistan",
+
+  "tooltip.bloxmod.fruit_hold": "Cầm trên tay chính, rồi bấm phím:",
+  "tooltip.bloxmod.sandevistan.1": "Cyberware: làm chậm thế giới xung quanh bạn.",
+  "tooltip.bloxmod.sandevistan.2": "Chuột phải, hoặc để trong túi đồ và bấm G.",
+  "tooltip.bloxmod.sandevistan.3": "Quá nhiệt sau 18 giây.",
+
+  "msg.bloxmod.hold_fruit": "Hãy cầm một trái ác quỷ trên tay chính.",
+  "msg.bloxmod.cooldown": "[%1$s] %2$s đang hồi chiêu: %3$ss",
+  "msg.bloxmod.cast": "[%1$s] %2$s",
+
+  "msg.bloxmod.sandevistan.missing": "Bạn không mang theo Sandevistan.",
+  "msg.bloxmod.sandevistan.on": "SANDEVISTAN KÍCH HOẠT",
+  "msg.bloxmod.sandevistan.off": "Sandevistan đã tắt",
+  "msg.bloxmod.sandevistan.time": "SANDEVISTAN  %s giây",
+  "msg.bloxmod.sandevistan.cooldown": "Sandevistan đang nguội: %s giây",
+  "msg.bloxmod.sandevistan.overheat": "SANDEVISTAN QUÁ NHIỆT - hệ thống sập!",
+
+  "msg.bloxmod.tiger.hunt": "Săn mồi! Thanh lửa: %s/100",
+  "msg.bloxmod.tiger.meter_low": "Thanh lửa chưa đủ (%1$s/%2$s). Hãy đánh trúng kẻ địch để nạp.",
+  "msg.bloxmod.tiger.blaze": "HÌNH THÁI LỬA!"
+}

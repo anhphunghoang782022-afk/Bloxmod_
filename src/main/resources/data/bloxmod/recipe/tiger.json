@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["FBF","BGB","FBF"],
+  "key": {"F":"minecraft:blaze_powder","B":"minecraft:bone","G":"minecraft:golden_apple"},
+  "result": { "id": "bloxmod:tiger", "count": 1 }
+}

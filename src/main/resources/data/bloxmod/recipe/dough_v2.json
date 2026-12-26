@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["HSH","SGS","HSH"],
+  "key": {"H":"minecraft:hay_block","S":"minecraft:slime_ball","G":"minecraft:golden_apple"},
+  "result": { "id": "bloxmod:dough_v2", "count": 1 }
+}

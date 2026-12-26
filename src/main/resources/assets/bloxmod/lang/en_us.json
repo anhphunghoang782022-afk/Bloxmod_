@@ -1,0 +1,36 @@
+{
+  "itemGroup.bloxmod": "Blox Fruits & Sandevistan",
+
+  "item.bloxmod.sandevistan": "Sandevistan",
+  "item.bloxmod.dough_v2": "Dough Fruit V2 (Awakened)",
+  "item.bloxmod.ice_v2": "Ice Fruit V2 (Awakened)",
+  "item.bloxmod.tiger": "Tiger Fruit (Beast)",
+
+  "key.category.bloxmod.main": "Blox Fruits & Sandevistan",
+  "key.bloxmod.move_z": "Fruit move Z",
+  "key.bloxmod.move_x": "Fruit move X",
+  "key.bloxmod.move_c": "Fruit move C",
+  "key.bloxmod.move_v": "Fruit move V",
+  "key.bloxmod.move_f": "Fruit move F",
+  "key.bloxmod.sandevistan": "Toggle Sandevistan",
+
+  "tooltip.bloxmod.fruit_hold": "Hold in your main hand, then press the keys:",
+  "tooltip.bloxmod.sandevistan.1": "Cyberware: slows the world around you.",
+  "tooltip.bloxmod.sandevistan.2": "Right-click, or keep it in your inventory and press G.",
+  "tooltip.bloxmod.sandevistan.3": "Overheats after 18 seconds.",
+
+  "msg.bloxmod.hold_fruit": "Hold a fruit in your main hand first.",
+  "msg.bloxmod.cooldown": "[%1$s] %2$s is cooling down: %3$ss",
+  "msg.bloxmod.cast": "[%1$s] %2$s",
+
+  "msg.bloxmod.sandevistan.missing": "You are not carrying a Sandevistan.",
+  "msg.bloxmod.sandevistan.on": "SANDEVISTAN ONLINE",
+  "msg.bloxmod.sandevistan.off": "Sandevistan offline",
+  "msg.bloxmod.sandevistan.time": "SANDEVISTAN  %s s",
+  "msg.bloxmod.sandevistan.cooldown": "Sandevistan is cooling down: %s s",
+  "msg.bloxmod.sandevistan.overheat": "SANDEVISTAN OVERHEAT - system crash!",
+
+  "msg.bloxmod.tiger.hunt": "Hunt! Fire Meter: %s/100",
+  "msg.bloxmod.tiger.meter_low": "Fire Meter too low (%1$s/%2$s). Hit enemies to charge it.",
+  "msg.bloxmod.tiger.blaze": "BLAZING FORM!"
+}
